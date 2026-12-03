@@ -1,0 +1,14 @@
+# render.yaml - tells Render how to build and run the app.
+services:
+  - type: web
+    name: sunbot-college-chatbot
+    runtime: python
+    plan: free
+    # Install packages, then train the model on Render's server
+    buildCommand: pip install -r requirements.txt && python train.py
+    # gunicorn is a production web server that runs the Flask "app" from app.py
+    startCommand: gunicorn app:app
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8

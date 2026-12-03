@@ -1,0 +1,321 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good evening",
+        "hello there",
+        "hi bot",
+        "is anyone there",
+        "hii",
+        "hey there",
+        "good afternoon",
+        "namaste",
+        "hello sunbot",
+        "hi how are you"
+      ],
+      "responses": [
+        "Hello! Welcome to Sunrise College. How can I help you?",
+        "Hi there! Ask me about admissions, fees, courses and more."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you later",
+        "see you",
+        "I am leaving",
+        "have a nice day",
+        "talk to you later",
+        "exit",
+        "bye bye",
+        "ok bye",
+        "catch you later",
+        "I have to go now",
+        "good night",
+        "that's all for today"
+      ],
+      "responses": [
+        "Goodbye! Have a great day.",
+        "See you soon! Good luck with your studies."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thanks a lot",
+        "that's helpful",
+        "thank you so much",
+        "great thanks",
+        "ok thanks",
+        "you helped me",
+        "thx",
+        "many thanks",
+        "thank you very much",
+        "thanks for the information",
+        "awesome thanks",
+        "cool thank you"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help! Anything else?"
+      ]
+    },
+    {
+      "tag": "bot_name",
+      "patterns": [
+        "what is your name",
+        "who are you",
+        "what are you",
+        "your name please",
+        "introduce yourself",
+        "are you a robot",
+        "are you human",
+        "what can you do",
+        "who am I talking to",
+        "tell me about yourself",
+        "what should I call you",
+        "are you a chatbot",
+        "how can you help me",
+        "what do you know"
+      ],
+      "responses": [
+        "I'm SunBot, the Sunrise College FAQ assistant. I can answer questions about admissions, fees, courses, hostel, library, scholarships and placements."
+      ]
+    },
+    {
+      "tag": "admission",
+      "patterns": [
+        "how can I get admission",
+        "admission process",
+        "how to apply",
+        "when do admissions start",
+        "admission requirements",
+        "what documents are needed for admission",
+        "eligibility for admission",
+        "application form",
+        "last date to apply",
+        "how do I join the college",
+        "I want to apply",
+        "how to get admitted",
+        "admission deadline",
+        "can I join this year",
+        "entrance exam for admission",
+        "when is the admission open"
+      ],
+      "responses": [
+        "Admissions open every year on 1 May and close on 30 June. Apply online at sunrisecollege.example/apply with your 12th marksheet, ID proof and two photos. Minimum eligibility is 50% in 12th grade."
+      ]
+    },
+    {
+      "tag": "fees",
+      "patterns": [
+        "what is the fee",
+        "fee structure",
+        "how much does it cost",
+        "tuition fees",
+        "course fees",
+        "how much is the fee for BCA",
+        "fees per year",
+        "is the fee high",
+        "can I pay fees in installments",
+        "fee payment",
+        "how much do I have to pay",
+        "what is the cost of B.Tech",
+        "total fees",
+        "how expensive is the college",
+        "price of the course",
+        "fee amount for BBA"
+      ],
+      "responses": [
+        "The yearly tuition fee is 60,000 rupees for BCA and BBA, and 75,000 rupees for B.Tech. Fees can be paid in two installments: July and January."
+      ]
+    },
+    {
+      "tag": "courses",
+      "patterns": [
+        "what courses are available",
+        "which courses do you offer",
+        "list of courses",
+        "programs offered",
+        "do you have BCA",
+        "do you offer engineering",
+        "what can I study here",
+        "undergraduate courses",
+        "is MBA available",
+        "departments in the college",
+        "which degree can I do",
+        "subjects offered",
+        "do you have data science",
+        "is B.Com available",
+        "what are the postgraduate programs",
+        "which branches are there"
+      ],
+      "responses": [
+        "We offer BCA, BBA, B.Com, B.Sc Data Science and B.Tech (Computer Science). Postgraduate courses: MCA and MBA."
+      ]
+    },
+    {
+      "tag": "timings",
+      "patterns": [
+        "what are the college timings",
+        "when does college start",
+        "what time do classes begin",
+        "college hours",
+        "when does college close",
+        "is college open on saturday",
+        "class timings",
+        "working days",
+        "what time does college open",
+        "what time do classes end",
+        "schedule of classes",
+        "is college open on sunday",
+        "daily timetable",
+        "at what time should I come to college"
+      ],
+      "responses": [
+        "Classes run from 9:00 AM to 4:00 PM, Monday to Friday. Saturday has optional labs from 9:00 AM to 1:00 PM. The college is closed on Sundays."
+      ]
+    },
+    {
+      "tag": "location",
+      "patterns": [
+        "where is the college",
+        "college address",
+        "how do I reach the college",
+        "location of the campus",
+        "where are you located",
+        "directions to college",
+        "nearest bus stop",
+        "is there college transport",
+        "where is the campus",
+        "what is the address",
+        "how far is the college",
+        "which city is the college in",
+        "bus to college",
+        "how can I get to the campus"
+      ],
+      "responses": [
+        "Sunrise College is at 12 Lake Road, Green City. College buses run from the city centre every 30 minutes, and the nearest bus stop is Lake Road Junction."
+      ]
+    },
+    {
+      "tag": "hostel",
+      "patterns": [
+        "is hostel available",
+        "hostel facilities",
+        "hostel fees",
+        "accommodation for students",
+        "where can I stay",
+        "is there a girls hostel",
+        "hostel rooms",
+        "does hostel provide food",
+        "can I stay on campus",
+        "living on campus",
+        "rooms for students",
+        "hostel charges",
+        "boys hostel",
+        "mess food in hostel"
+      ],
+      "responses": [
+        "Yes, separate hostels for boys and girls are available. The hostel fee is 45,000 rupees per year, including three meals a day and Wi-Fi."
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "library timings",
+        "is there a library",
+        "how many books can I borrow",
+        "when is the library open",
+        "library rules",
+        "can I study in the library",
+        "e-library access",
+        "library late fee",
+        "when does the library close",
+        "borrow books",
+        "reading room",
+        "library books",
+        "digital library",
+        "how long can I keep a book"
+      ],
+      "responses": [
+        "The library is open 8:00 AM to 8:00 PM on weekdays. Students can borrow up to 4 books for 14 days. E-library access is free with your student ID."
+      ]
+    },
+    {
+      "tag": "scholarship",
+      "patterns": [
+        "are scholarships available",
+        "scholarship details",
+        "financial aid",
+        "how to get a scholarship",
+        "merit scholarship",
+        "fee concession",
+        "scholarship for poor students",
+        "can I get a discount on fees",
+        "money help for students",
+        "financial support",
+        "I cannot afford the fees",
+        "grants for students",
+        "fee waiver",
+        "discount for toppers"
+      ],
+      "responses": [
+        "Students with 90% or more in 12th grade get a 50% merit scholarship. Need-based fee concessions are also available. Apply at the accounts office before 31 July."
+      ]
+    },
+    {
+      "tag": "placements",
+      "patterns": [
+        "what about placements",
+        "placement record",
+        "which companies come for placement",
+        "average package",
+        "highest package",
+        "do you provide internships",
+        "job opportunities after graduation",
+        "placement percentage",
+        "which firms hire students",
+        "will I get a job",
+        "campus recruitment",
+        "salary after graduation",
+        "top recruiters",
+        "internship opportunities"
+      ],
+      "responses": [
+        "Last year 85% of eligible students were placed. The average package was 4.5 LPA and the highest was 18 LPA. Recruiters include TCS, Infosys, Wipro and Accenture."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "contact number",
+        "how can I contact you",
+        "phone number",
+        "email address",
+        "who should I call",
+        "contact the office",
+        "helpline number",
+        "talk to a person",
+        "give me your phone number",
+        "how do I reach the office",
+        "office email",
+        "customer care number",
+        "whom to contact for help",
+        "I need to speak to someone"
+      ],
+      "responses": [
+        "You can call the office at +91 98765 43210 (10 AM to 5 PM) or email info@sunrisecollege.example."
+      ]
+    }
+  ]
+}
